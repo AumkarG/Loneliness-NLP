@@ -1,0 +1,30 @@
+[
+  {
+    "id": "p1",
+    "title": "Feeling alone lately",
+    "body": "I moved to a new city and don't know many people. I feel lonely most evenings.",
+    "subreddit": "r/mentalhealth",
+    "created_utc": 1672531200
+  },
+  {
+    "id": "p2",
+    "title": "Is this loneliness normal?",
+    "body": "Even when I'm with friends I sometimes feel isolated. Looking for advice.",
+    "subreddit": "r/lonely",
+    "created_utc": 1672617600
+  },
+  {
+    "id": "p3",
+    "title": "Happy day :)",
+    "body": "Went hiking today and met a few friendly people. Feeling grateful and not so alone.",
+    "subreddit": "r/hiking",
+    "created_utc": 1672704000
+  },
+  {
+    "id": "p4",
+    "title": "Work is busy",
+    "body": "Lots of deadlines at work; haven't had time to catch up with friends.",
+    "subreddit": "r/productivity",
+    "created_utc": 1672790400
+  }
+]

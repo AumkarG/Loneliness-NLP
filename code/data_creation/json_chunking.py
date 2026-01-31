@@ -2,6 +2,7 @@ import json
 import time
 
 input_filename = "/home/agadekar8/loneliness_taxonomy/input_data/2019_01.json"
+output_filename = f"/home/agadekar8/loneliness_taxonomy/input_data/data_chunks/filtered_{file_count}.json"
 keys_to_keep = {"subreddit", "subreddit_id", "author", "selftext", "url", "title"}
 
 start_time = time.time()
@@ -19,7 +20,6 @@ with open(input_filename, 'r', encoding='utf-8') as infile:
         if i % batch_size == 0:
             if outfile:
                 outfile.close()
-            output_filename = f"/home/agadekar8/loneliness_taxonomy/input_data/data_chunks/filtered_{file_count}.json"
             outfile = open(output_filename, 'w', encoding='utf-8')
             file_count += 1
         record = json.loads(line)

@@ -1,0 +1,10 @@
+pandas
+nltk
+scikit-learn
+gensim
+bertopic
+spacy
+pyspark
+umap-learn
+hdbscan
+sentence-transformers

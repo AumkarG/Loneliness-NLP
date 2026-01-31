@@ -1,0 +1,26 @@
+{
+  "p1": {
+    "flagged": true,
+    "keywords": [
+      "alone",
+      "lonely"
+    ]
+  },
+  "p2": {
+    "flagged": true,
+    "keywords": [
+      "isolated",
+      "loneliness"
+    ]
+  },
+  "p3": {
+    "flagged": true,
+    "keywords": [
+      "alone"
+    ]
+  },
+  "p4": {
+    "flagged": false,
+    "keywords": []
+  }
+}
