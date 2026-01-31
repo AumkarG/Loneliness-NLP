@@ -112,12 +112,3 @@ python scripts/run_demo.py
 ```
 
 The demo will create `data/chunks/` and `outputs/` and write small JSON artifacts showing chunk contents, extracted keywords and simple loneliness flags.
-
-
-## License
-
-Specify your preferred license. If you don't have one yet, consider adding an `MIT` or `Apache-2.0` license file.
-
----
-
-If you'd like, I can: add a `requirements.txt`, create a compact demo dataset and a one-command `make demo` or `scripts/run_demo.py` to show an end-to-end example. Tell me which you prefer and I will implement it next.
