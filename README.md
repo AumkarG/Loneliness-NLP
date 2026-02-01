@@ -92,21 +92,6 @@ python code/optimized_spark_execution/lonely_spark.py
 - If any script calls an external LLM or API, make sure to set the corresponding API key as an environment variable or configure it in the script.
 - If you want, I can create a `requirements.txt` or a minimal example dataset and an automated example that walks through the whole pipeline.
 
-## Next steps (suggested)
-
-1. Add a `requirements.txt` or `pyproject.toml` with exact pinned dependencies.
-2. Add a small example dataset (or a script that creates synthetic examples) and a one-command demo that runs end-to-end.
-3. Add docstrings and inline comments to scripts that assume specific input formats so others can reuse them easily.
-
-Updates included in this commit:
-
-- Added `LICENCE` (MIT) at the repository root.
-- Added a `requirements.txt` listing common NLP packages referenced by the scripts.
-- Added `data/example_posts.json` — a tiny example dataset.
-- Added `scripts/run_demo.py` — a self-contained demo that chunks the example data, extracts simple keywords and flags posts that contain loneliness signals. It uses only the standard library so you can run it right away.
-
-To run the demo (no extra packages required):
-
 ```bash
 python scripts/run_demo.py
 ```
